@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/news-image-20261203/rqzaxbot2-oss/makefun-news-image-20261203-endync/rank.svg)](https://make.fun/bounty/news-image-20261203/leaderboard)
 [![reward](https://make.fun/badge/news-image-20261203/rqzaxbot2-oss/makefun-news-image-20261203-endync/reward.svg)](https://make.fun/bounty/news-image-20261203)
 
-An entry for the make.fun news-image bounty: a 1024x1024 front page that sums up the day, copied to /output/entry.png by a deterministic Node program.
+An entry for the make.fun news-image bounty: a dense 1024x1024 front page carrying twelve of the day's stories, copied to /output/entry.png by a deterministic Node program.
 
 ## Run it
 
